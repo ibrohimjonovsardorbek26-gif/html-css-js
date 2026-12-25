@@ -1,0 +1,298 @@
+:root {
+  --bg-color: #ffffff;
+  --title-color: #282525;
+  --text-color: #5d5656;
+  --main-color: #dc3845;
+}
+
+.dark-mode {
+  --bg-color: #2b1d1f;
+  --title-color: #ffffff;
+  --text-color: #bcb8b8;
+  --main-color: #d12d3c;
+}
+
+body {
+  background-color: var(--bg-color);
+  height: 100vh;
+}
+body.dark-mode .links .link {
+  color: white;
+}
+
+.home-btn {
+  background-color: var(--main-color);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+li {
+  list-style: none;
+}
+input {
+  outline: none;
+}
+button {
+  border: none;
+}
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.logo {
+  display: flex;
+  gap: 4px;
+}
+.logo-title {
+  color: #282525;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  color: var(--title-color);
+}
+.navbar {
+  height: 72px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 62px;
+}
+.links {
+  display: flex;
+  gap: 48px;
+}
+.link {
+  color: #282525;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+}
+.link-subtitle {
+  color: #dc3845;
+}
+.wrapper1 {
+  height: 634px;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.picture1 {
+  margin-left: 156px;
+}
+.desc1 {
+  width: 450px;
+  height: 286px;
+}
+.home-title {
+  color: #282525;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 140%;
+  margin-bottom: 16px;
+  color: var(--title-color);
+}
+.home-str {
+  color: #5d5656;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 100%;
+  margin-bottom: 48px;
+  color: var(--text-color);
+}
+.home-btn {
+  background-color: #dc3845;
+  color: white;
+  padding: 20px 56px;
+  border-radius: 64px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+}
+.first {
+  height: 440px;
+  padding-left: 299px;
+  padding-right: 299px;
+}
+.section-title {
+  text-align: center;
+  padding-top: 72px;
+  margin-bottom: 56px;
+  color: var(--title-color);
+}
+.gifts {
+  width: 682px;
+  height: 208px;
+  display: flex;
+  gap: 128px;
+}
+.gift {
+  width: 142px;
+  height: 208px;
+}
+.gift-picture {
+  margin-bottom: 12px;
+  text-align: center;
+}
+.gift-title {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  color: #282525;
+  margin-bottom: 5px;
+  text-align: center;
+  color: var(--title-color);
+}
+.gift-str {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  color: #5d5656;
+  margin-bottom: 5px;
+  text-align: center;
+  color: var(--text-color);
+}
+
+@media (max-width: 500px) {
+  body {
+    width: 100%;
+  }
+
+  .container {
+    width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    height: 56px;
+    margin-bottom: 0;
+  }
+
+  .logo-title {
+    font-size: 14px;
+  }
+
+  .logo img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .links {
+    gap: 0;
+  }
+
+  .link {
+    display: none;
+  }
+
+  .light-dark-mode {
+    background: transparent;
+  }
+
+  .light-dark-mode img {
+    width: 20px;
+  }
+
+  /* HERO SECTION */
+  .wrapper1 {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    text-align: center;
+    padding-top: 25px;
+  }
+
+  .picture1 {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .picture1 img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+  }
+
+  .desc1 {
+    width: 100%;
+    height: auto;
+    margin-top: 15px;
+  }
+
+  .home-title {
+    font-size: 21px;
+    line-height: 130%;
+    margin-bottom: 12px;
+  }
+
+  .home-str {
+    font-size: 11px;
+    line-height: 140%;
+    margin-bottom: 20px;
+  }
+
+  .home-str br {
+    display: none;
+  }
+
+  .home-btn {
+    padding: 13px 40px;
+    font-size: 12px;
+  }
+
+  /* GIVING SECTION */
+  .first {
+    height: auto;
+    padding-left: 0;
+    padding-right: 0;
+    margin-top: 65px;
+  }
+
+  .section-title {
+    font-size: 18px;
+    line-height: 140%;
+    padding-top: 0;
+    margin-bottom: 35px;
+  }
+
+  .gifts {
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 15px;
+  }
+
+  .gift {
+    width: 100%;
+    height: auto;
+  }
+
+  .gift-picture {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+
+  .gift-title {
+    font-size: 14px;
+    margin-bottom: 7px;
+  }
+
+  .gift-str {
+    font-size: 11px;
+    line-height: 140%;
+  }
+}
